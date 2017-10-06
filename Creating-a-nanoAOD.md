@@ -70,7 +70,7 @@ cd $CMSSW_BASE/src/PhysicsTools/NanoAOD/test
 Run a local test job using:
 
 ```
-cmsRun -e -j info.xml nano_cfg.py
+cmsRun -e -j info.xml nano_data_cfg.py
 ```
 
 
